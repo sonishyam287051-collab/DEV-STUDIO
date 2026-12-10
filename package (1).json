@@ -1,0 +1,1 @@
+{"description":"THE DS PRODUCTIONS - client gallery server","engines":{"node":">=18"},"main":"server.js","name":"dev-studio-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
